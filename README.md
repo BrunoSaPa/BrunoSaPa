@@ -1,4 +1,4 @@
-[![Five views of the same flower, from silver contours to full color](./bloom.webp)](https://www.br unosanchez.me/)
+[![Five views of the same flower, from silver contours to full color](./bloom.webp)](https://www.brunosanchez.me/)
 
 <h1 align="center">tech is cool, i guess</h1>
 
