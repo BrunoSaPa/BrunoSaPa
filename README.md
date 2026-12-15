@@ -1,11 +1,28 @@
 [![Five views of the same flower, from silver contours to full color](./bloom.webp)](https://www.brunosanchez.me/)
 
-### I like my math in aluminum.
 
-My [ray tracer](https://github.com/BrunoSaPa/Raytracer) turns geometry into pixels. [This flower](./bloom.py) went the other way, from 120 silhouettes back into 3D.
+<h1 align="center">tech is cool, i guess</h1>
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?size=22&color=B3001B&center=true&vCenter=true&width=550&lines=Learning+about+AI+%26+Computer+Vision;Creating+End-to-End+Products;Designing+Rectangles+(iykyk);Making+Logistics+Easy+in+Mexico;I%27d+love+to+Build+Cars+someday" />
+</p>
 
-I'm joining my family's CNC shop. My kind of computer vision problem: *is that a scratch, or just the light?*
+---
 
-I study Systems Engineering & Computer Graphics in Guadalajara. I'm preparing for a master's in pure math.
+## About Me  
+\- Currently studying at \*\*Universidad Panamericana\*\*, pursuing a degree in \*\*Systems Engineering & Computer Graphics\*\* — graduating in 2029  
+\- Passionate about \*\*businesses in software\*\* and turning ideas into scalable products  
+\- Currently working on making \*\*logistics accessible and easy to use for everyone in Mexico\*\*  - shameless plug cough www.sendit.mx
+\- Learning \*\*computer vision\*\* 
+\- Love creating \*\*end-to-end products\*\*
+\- I like designing rectangles to type on (iykyk)
+\- Part of the \*\*UP Lightning\*\* team, building electric cars for Electraton  
+\- Dream project: \*\*designing and building cars\*\*  
 
-<sub>[brunosanchez.me](https://www.brunosanchez.me/) &nbsp;·&nbsp; Still designing rectangles you can type on. Someday, a car.</sub>
+---
+
+## My Tech Toolbox  
+<p align="center">
+  <code>JavaScript</code> <code>Python</code> <code>Node.js</code> <code>React</code> <code>Next.js</code> <code>Express.js</code> <code>PostgreSQL</code> <br/>
+ <code>Tailwind CSS</code> <code>Shadcn</code> <code>Fusion 360</code> <code>Blender</code><br/>
+  <code>KiCad</code> <code>CNC</code> <code>Injection Molding</code> <code>3D Printing</code>
+</p>
